@@ -1,6 +1,9 @@
 As mentioned in the plugin page, particles are completely configurable. Below, is a guide for that:  
 
+***
+
 First, here is a list of the available particles from the API:  
+### Particles
 * ASH
 * BARRIER
 * BLOCK_CRACK
@@ -106,7 +109,7 @@ All you have to do is just put "|" between the particles like this:
 heal-particles-name: HEART|VILLAGER_HAPPY|VILLAGER_ANGRY
 ```  
 ### 2. Change locations  
-If you the particle to show up behind the player or somewhere else:  
+If you want the particle to show up behind the player or somewhere else:  
 ```yaml
 heal-particles-name: HEART location=-1,0,0|VILLAGER_HAPPY location=0,1,0
 ```  
